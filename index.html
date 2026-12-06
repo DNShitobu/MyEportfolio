@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Mohammed Kamal-Deen Fuseini | Educator and Cybersecurity Researcher</title>
+<meta name="description" content="Educator, MPhil candidate in Cybersecurity and Digital Forensics, and Wikimedia organizer working on deepfake detection and Dagbani language technology in Tamale, Ghana."/>
+<meta name="theme-color" content="#0f2f4b"/>
+<link rel="canonical" href="https://dnshitobu.netlify.app/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Mohammed Kamal-Deen Fuseini"/>
+<meta property="og:description" content="Educator, cybersecurity researcher and Wikimedia organizer based in Tamale, Ghana."/>
+<meta property="og:url" content="https://dnshitobu.netlify.app/"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f4b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23e2b45a'%3EMK%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<script>
+/* set theme before paint to avoid a flash */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem('theme');}catch(e){}
+  if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  document.documentElement.setAttribute('data-theme',t);
+  document.documentElement.classList.add('js');
+})();
+</script>
+<style>
+:root{
+  --bg:#fbfaf7; --surface:#ffffff; --surface-2:#f3f1ea; --line:#e3e0d5;
+  --ink:#14202e; --ink-2:#44505e; --ink-3:#5b6674;
+  --brand:#123b5e; --brand-hover:#0c2c47; --on-brand:#ffffff;
+  --accent:#8a5a00; --accent-bg:#f6ecd6;
+  --deep:#0f2f4b;
+  --shadow:0 1px 2px rgba(20,32,46,.06),0 8px 24px rgba(20,32,46,.06);
+  --radius:12px;
+  --nav-h:64px;
+  --max:1120px;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0c131b; --surface:#131c27; --surface-2:#1a2531; --line:#263444;
+  --ink:#eaeef3; --ink-2:#b4bfcc; --ink-3:#93a0af;
+  --brand:#8fbfe8; --brand-hover:#b0d3f2; --on-brand:#0c131b;
+  --accent:#e2b45a; --accent-bg:#2a2314;
+  --deep:#0a1520;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.15;color:var(--ink);letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brand);color:var(--on-brand);padding:.6rem 1rem;border-radius:8px;z-index:2000}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
+.icon{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.icon.fill{fill:currentColor;stroke:none}
+
+/* ---------- header ---------- */
+header.site{position:fixed;inset:0 0 auto 0;height:var(--nav-h);z-index:1000;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.site.scrolled{border-bottom-color:var(--line)}
+header.site .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--ink)}
+.logo span{color:var(--accent)}
+nav.primary ul{display:flex;gap:.25rem}
+nav.primary a{display:block;padding:.45rem .8rem;border-radius:8px;font-size:.9rem;font-weight:500;color:var(--ink-2);transition:color .15s,background .15s}
+nav.primary a:hover{color:var(--ink);background:var(--surface-2)}
+nav.primary a[aria-current="true"]{color:var(--brand);background:var(--surface-2)}
+.tools{display:flex;gap:.5rem;align-items:center}
+.icon-btn{width:40px;height:40px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer;transition:border-color .15s,color .15s}
+.icon-btn:hover{color:var(--ink);border-color:var(--ink-3)}
+.icon-btn .icon{width:18px;height:18px}
+.sun{display:none}
+[data-theme="dark"] .sun{display:block}
+[data-theme="dark"] .moon{display:none}
+.menu-btn{display:none}
+.mobile-nav{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.5rem 1rem;z-index:999}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:.8rem 0;border-bottom:1px solid var(--line);font-weight:500;color:var(--ink-2)}
+.mobile-nav li:last-child a{border-bottom:0}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.35rem;border-radius:10px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.btn-primary{background:var(--brand);color:var(--on-brand)}
+.btn-primary:hover{background:var(--brand-hover)}
+.btn-outline{border-color:var(--line);background:var(--surface);color:var(--ink)}
+.btn-outline:hover{border-color:var(--ink-3)}
+
+/* ---------- sections ---------- */
+section{padding:5.5rem 0;scroll-margin-top:var(--nav-h)}
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+h2.title{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:2.25rem}
+.lead{font-size:1.15rem;color:var(--ink-2);max-width:62ch}
+
+/* ---------- hero ---------- */
+#home{padding:calc(var(--nav-h) + 4rem) 0 5rem}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:4rem;align-items:center}
+.hero .place{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:500;color:var(--ink-2);margin-bottom:1.25rem}
+h1{font-size:clamp(2.6rem,5.6vw,4.4rem);line-height:1.04;margin-bottom:1.25rem}
+.role{font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.55rem);font-weight:500;color:var(--accent);margin-bottom:1.25rem}
+.hero .lead{margin-bottom:2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:2rem}
+.social{display:flex;gap:.5rem;flex-wrap:wrap}
+.social a{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);transition:color .15s,border-color .15s}
+.social a:hover{color:var(--brand);border-color:var(--brand)}
+.social .icon{width:19px;height:19px}
+.portrait{position:relative;aspect-ratio:4/5;max-width:340px;margin-left:auto;width:100%;border-radius:20px;overflow:hidden;background:var(--deep);box-shadow:var(--shadow)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.portrait .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:6rem;color:var(--accent);letter-spacing:.02em}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:4rem;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.fact{background:var(--surface);padding:1.25rem 1.5rem}
+.fact b{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:600;color:var(--ink);line-height:1.1}
+.fact span{font-size:.9rem;color:var(--ink-3)}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem}
+.about p{color:var(--ink-2);margin-bottom:1.1rem;max-width:60ch}
+.about p:last-child{margin-bottom:0}
+.interests h3{font-size:1.15rem;margin-bottom:1rem}
+.interests li{padding:.75rem 0;border-top:1px solid var(--line);color:var(--ink-2)}
+.interests li:last-child{border-bottom:1px solid var(--line)}
+.interests b{color:var(--ink);font-weight:600}
+
+/* ---------- timeline ---------- */
+.tl{border-top:1px solid var(--line)}
+.tl-row{display:grid;grid-template-columns:180px 1fr;gap:2rem;padding:1.75rem 0;border-bottom:1px solid var(--line)}
+.tl-when{font-size:.9rem;font-weight:500;color:var(--ink-3);padding-top:.2rem}
+.tl-row h3{font-size:1.25rem;margin-bottom:.25rem}
+.tl-org{font-size:.95rem;font-weight:600;color:var(--accent);margin-bottom:.6rem}
+.tl-row p{color:var(--ink-2);max-width:68ch}
+
+/* ---------- research ---------- */
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:2.5rem;display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);background:var(--accent-bg);padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem}
+.paper h3{font-size:1.55rem;margin-bottom:1rem;line-height:1.25}
+.paper p{color:var(--ink-2);margin-bottom:1rem}
+.paper p:last-child{margin-bottom:0}
+.meta dt{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.2rem}
+.meta dd{color:var(--ink);margin-bottom:1.25rem}
+.meta a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.progress li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-top:1px solid var(--line);font-size:.95rem;color:var(--ink-2)}
+.progress li:last-child{border-bottom:1px solid var(--line)}
+.progress .done{color:var(--brand);font-weight:600;white-space:nowrap}
+.progress .todo{color:var(--ink-3);white-space:nowrap}
+
+/* ---------- projects ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;transition:border-color .18s,box-shadow .18s,transform .18s}
+section.alt .card{background:var(--bg)}
+.card:hover{border-color:var(--ink-3);box-shadow:var(--shadow);transform:translateY(-2px)}
+.card .kind{font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+.card h3{font-size:1.2rem;margin-bottom:.6rem}
+.card p{color:var(--ink-2);font-size:.98rem;margin-bottom:1.1rem}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;margin-bottom:1.1rem}
+.stack span{font-size:.8rem;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);padding:.15rem .6rem;border-radius:6px}
+.card .go{display:inline-flex;align-items:center;gap:.4rem;font-weight:600;font-size:.95rem;color:var(--brand)}
+.card .go:hover{text-decoration:underline;text-underline-offset:3px}
+.more{margin-top:2rem;color:var(--ink-2)}
+.more a{color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- wikimedia ---------- */
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:2.5rem}
+.role-item{padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}
+.role-item h3{font-size:1.1rem;margin-bottom:.4rem}
+.role-item p{color:var(--ink-2);font-size:.98rem}
+.langs{padding:1.75rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}
+.langs h3{font-size:1.15rem;margin-bottom:.75rem}
+.langs p{color:var(--ink-2);max-width:80ch}
+.langs p + p{margin-top:.75rem}
+
+/* ---------- skills ---------- */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.skills h3{font-size:1.1rem;margin-bottom:.9rem;padding-bottom:.6rem;border-bottom:2px solid var(--accent);display:inline-block}
+.skills li{padding:.45rem 0;color:var(--ink-2);border-bottom:1px solid var(--line)}
+
+/* ---------- contact ---------- */
+#contact{background:var(--deep);color:#fff;padding:6rem 0}
+#contact .eyebrow{color:#e2b45a}
+#contact h2{color:#fff;font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem;max-width:20ch}
+#contact p.lead{color:rgba(255,255,255,.8);margin-bottom:2rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
+.links a{display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1.15rem;border:1px solid rgba(255,255,255,.28);border-radius:10px;color:#fff;font-weight:500;font-size:.95rem;transition:background .15s,border-color .15s}
+.links a:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+
+footer{background:var(--deep);border-top:1px solid rgba(255,255,255,.1);padding:1.5rem 0;color:rgba(255,255,255,.7);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer a{color:#e2b45a;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  nav.primary{display:none}
+  .menu-btn{display:grid}
+  .hero{grid-template-columns:1fr;gap:2.5rem}
+  .portrait{margin:0;max-width:320px;order:-1}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .about,.paper{grid-template-columns:1fr;gap:2rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .skills{grid-template-columns:1fr}
+  .tl-row{grid-template-columns:1fr;gap:.4rem}
+}
+@media (max-width:640px){
+  section{padding:4rem 0}
+  #home{padding-top:calc(var(--nav-h) + 2rem)}
+  .cards,.roles{grid-template-columns:1fr}
+  .paper{padding:1.5rem}
+  .wrap{padding:0 1.25rem}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 8v8M12 8h2a4 4 0 0 1 0 8h-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+</svg>
+
+<header class="site" id="top">
+  <div class="wrap">
+    <a href="#home" class="logo">M. K. <span>Fuseini</span></a>
+    <nav class="primary" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#wikimedia">Wikimedia</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" type="button">
+        <svg class="icon moon"><use href="#i-moon"/></svg>
+        <svg class="icon sun"><use href="#i-sun"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav" type="button">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#wikimedia">Wikimedia</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+
+<!-- HOME -->
+<section id="home">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="place"><svg class="icon"><use href="#i-pin"/></svg> Tamale, Ghana</p>
+        <h1>Mohammed Kamal-Deen Fuseini</h1>
+        <p class="role">Educator, cybersecurity researcher, Wikimedia organizer</p>
+        <p class="lead">I teach at a secondary school with the Ghana Education Service and I'm an MPhil candidate in Cybersecurity and Digital Forensics. My research is on detecting deepfake video. I also work on getting Dagbani and other Gur/Mabia languages onto Wikipedia and Wikidata.</p>
+        <div class="cta">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+        <div class="social">
+          <a href="mailto:fuseinikamaldeen@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+          <a href="https://github.com/DNShitobu" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+          <a href="https://www.linkedin.com/in/mohammed-kamal-deen-fuseini-946242122/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+          <a href="https://orcid.org/0000-0003-0140-4878" target="_blank" rel="noopener" aria-label="ORCID"><svg class="icon"><use href="#i-orcid"/></svg></a>
+          <a href="https://meta.wikimedia.org/wiki/User:Dnshitobu" target="_blank" rel="noopener" aria-label="Wikimedia"><svg class="icon"><use href="#i-globe"/></svg></a>
+          <a href="https://x.com/dnshitobu" target="_blank" rel="noopener" aria-label="X"><svg class="icon fill"><use href="#i-x"/></svg></a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="mono" aria-hidden="true">MKF</div>
+        <!-- The photo (profile.png) covers the monogram; the monogram shows if the file is missing. -->
+        <img src="profile.png" alt="Portrait of Mohammed Kamal-Deen Fuseini" width="240" height="371" onerror="this.remove()"/>
+      </div>
+    </div>
+    <div class="facts reveal">
+      <div class="fact"><b>2006</b><span>Student leadership since</span></div>
+      <div class="fact"><b>2019</b><span>Wikimedia contributor since</span></div>
+      <div class="fact"><b>16+</b><span>Languages incubated</span></div>
+      <div class="fact"><b>60+</b><span>Public GitHub repositories</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h2 class="title">Teaching, research and open knowledge</h2>
+    <div class="about">
+      <div class="reveal">
+        <p>I'm a professional teacher with the Ghana Education Service, and I'm completing an MPhil in Cybersecurity and Digital Forensics. Most of my work sits where technology, language and community meet.</p>
+        <p>As a Wikimedia organizer I have spent years making the Dagbani language and other Gur/Mabia languages of West Africa visible and searchable online. A language with no digital presence is easy to lose, and I'd like to help change that for the ones I work with.</p>
+        <p>My research uses hybrid multi-modal deep learning to detect deepfake video. I'm also active in student leadership, digital literacy and gender equity, and I've been involved in leadership since 2006.</p>
+      </div>
+      <div class="interests reveal">
+        <h3>Interests</h3>
+        <ul>
+          <li><b>Cybersecurity and AI.</b> Deepfake detection, digital forensics.</li>
+          <li><b>Language digitization.</b> NLP, corpus building and voice data for African languages.</li>
+          <li><b>Open knowledge.</b> Wikipedia, Wikidata and free access to information.</li>
+          <li><b>Gender and equity.</b> Digital inclusion and leadership.</li>
+          <li><b>Biodiversity.</b> Documenting local ecological knowledge in Dagbani.</li>
+          <li><b>Internet governance.</b> Policy and digital rights.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2 class="title">Education and work</h2>
+    <div class="tl">
+      <div class="tl-row reveal">
+        <div class="tl-when">2023 – Present</div>
+        <div>
+          <h3>MPhil, Cybersecurity and Digital Forensics</h3>
+          <p class="tl-org">Graduate School, Ghana</p>
+          <p>Researching hybrid multi-modal deep learning frameworks for deepfake video detection. Chapters 1 and 2 are complete, and a PRISMA systematic literature review is written up for submission to IEEE Transactions on Information Forensics and Security.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">2019 – Present</div>
+        <div>
+          <h3>Professional Teacher</h3>
+          <p class="tl-org">Ghana Education Service</p>
+          <p>Teaching at secondary school level and bringing ICT, digital literacy and open knowledge tools into the classroom. I also support student leadership.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">2021 – Present</div>
+        <div>
+          <h3>Wikimedian in Residence and community leader</h3>
+          <p class="tl-org">Wikimedia Foundation · Dagbani Wikimedians User Group</p>
+          <p>Wikimedian in Residence for the Wikidata for Education project (Ghana pilot). Co-lead of the Gurene Wikimedia Community and co-founder of the Igala Wikimedia Community in Nigeria. Language Lead for the Ghanaian Wikimedia Language Communities Meetup, 2023–24.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">2022</div>
+        <div>
+          <h3>Ghana School of Internet Governance Fellow</h3>
+          <p class="tl-org">GIFEC · Internet Society</p>
+          <p>Fellowship covering internet governance policy, digital rights and the governance of emerging technology in Africa.</p>
+        </div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-when">2019 – Present</div>
+        <div>
+          <h3>Language activist and presenter</h3>
+          <p class="tl-org">Global Voices · Rising Voices · UNESCO</p>
+          <p>Presented on Dagbani digital activism at programs funded by Global Voices, Rising Voices and UNESCO, and completed Rising Voices and heritage-institution courses on language revitalization.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Research</p>
+    <h2 class="title">Detecting deepfake video</h2>
+    <div class="paper reveal">
+      <div>
+        <span class="tag">MPhil dissertation · In progress</span>
+        <h3>A Hybrid Multi-Modal Deep Learning Framework for the Detection of Deepfake Videos</h3>
+        <p>The dissertation builds a framework that combines facial dynamics, audio-visual synchrony, biological signals and spatiotemporal artifacts, with the aim of detecting synthetic media more reliably than single-modal methods.</p>
+        <p>It has already produced a PRISMA-compliant systematic literature review, <em>"Single-Modal versus Hybrid Multi-Modal Frameworks for the Detection of Deepfake Videos"</em>, being prepared for IEEE Transactions on Information Forensics and Security.</p>
+      </div>
+      <div class="meta">
+        <dl>
+          <dt>Degree</dt><dd>MPhil Cybersecurity and Digital Forensics</dd>
+          <dt>Target journal</dt><dd>IEEE Transactions on Information Forensics and Security</dd>
+          <dt>ORCID</dt><dd><a href="https://orcid.org/0000-0003-0140-4878" target="_blank" rel="noopener">0000-0003-0140-4878</a></dd>
+          <dt>Progress</dt>
+        </dl>
+        <ul class="progress">
+          <li><span>Ch. 1 Introduction</span><span class="done">Done</span></li>
+          <li><span>Ch. 2 Literature review</span><span class="done">Done</span></li>
+          <li><span>Ch. 3 Methodology</span><span class="todo">In progress</span></li>
+          <li><span>Ch. 4–5</span><span class="todo">Upcoming</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2 class="title">Selected work</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <p class="kind">Research · Security</p>
+        <h3>Deepfake detection</h3>
+        <p>A deepfake video detector, plus face-generation experiments with a VAE, a Wasserstein GAN, diffusion and a classic autoencoder, all built for the MPhil work.</p>
+        <div class="stack"><span>Python</span><span>Deep learning</span><span>Computer vision</span></div>
+        <a class="go" href="https://github.com/DNShitobu/Deepfake-detector" target="_blank" rel="noopener">Source on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Language technology</p>
+        <h3>Dagbani text-to-speech</h3>
+        <p>A single-speaker Dagbani speech synthesis pipeline that fine-tunes VITS and MMS-TTS, with a data inventory and a Colab notebook.</p>
+        <div class="stack"><span>Python</span><span>VITS</span><span>MMS-TTS</span></div>
+        <a class="go" href="https://github.com/DNShitobu/dagbani-tts" target="_blank" rel="noopener">Source on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Language technology</p>
+        <h3>Dagbani syllabifier</h3>
+        <p>Splits Dagbani text into syllables for NLP pipelines and language learning.</p>
+        <div class="stack"><span>Python</span><span>NLP</span><span>Dagbani</span></div>
+        <a class="go" href="https://github.com/DNShitobu/Dagbani-Syllabifier" target="_blank" rel="noopener">Source on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Machine learning</p>
+        <h3>RAG document chatbot</h3>
+        <p>Ask questions about any document. Uses FAISS for retrieval, sentence-transformers for embeddings and Flan-T5 to generate answers.</p>
+        <div class="stack"><span>Python</span><span>FAISS</span><span>Flan-T5</span></div>
+        <a class="go" href="https://github.com/DNShitobu/rag-document-chatbot" target="_blank" rel="noopener">Source on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Web · Client site</p>
+        <h3>Tarimbia Construction</h3>
+        <p>A company website built and deployed for a construction business.</p>
+        <div class="stack"><span>TypeScript</span><span>Vercel</span></div>
+        <a class="go" href="https://tarimbiaconstruction.vercel.app" target="_blank" rel="noopener">Visit live site <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Web · Small business</p>
+        <h3>Point of sale for SMEs</h3>
+        <p>A point-of-sale system for small and medium-sized businesses.</p>
+        <div class="stack"><span>TypeScript</span></div>
+        <a class="go" href="https://github.com/DNShitobu/pos" target="_blank" rel="noopener">Source on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <p class="kind">Web App · Tools</p>
+        <h3>Restaurant POS System</h3>
+        <p>Full-featured point-of-sale with a 39-table floor plan across 4 dining sections, menu management, split billing, KOT printing, and daily revenue summaries. Supabase-backed auth and sync; works offline with localStorage.</p>
+        <div class="stack"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Supabase</span></div>
+        <a class="go" href="restaurant-pos.html" target="_blank" rel="noopener">Live Demo <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <p class="more">There are more than 60 repositories on <a href="https://github.com/DNShitobu?tab=repositories" target="_blank" rel="noopener">GitHub</a>, including a dozen machine learning projects and several business websites.</p>
+  </div>
+</section>
+
+<!-- WIKIMEDIA -->
+<section id="wikimedia" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Wikimedia</p>
+    <h2 class="title">Building open knowledge communities</h2>
+    <p class="lead reveal" style="margin-bottom:2.5rem">I have contributed to Wikimedia projects since 2019, training editors and starting communities so that African languages have a lasting home on Wikipedia and Wikidata.</p>
+    <div class="roles">
+      <div class="role-item reveal"><h3>Outreach and Partnership Manager</h3><p>Wiki Loves Ramadan. Leads outreach and institutional partnerships.</p></div>
+      <div class="role-item reveal"><h3>Regional Fund Committee member</h3><p>Sub-Saharan Africa and Middle East &amp; Africa. Reviews and allocates Wikimedia Foundation grants.</p></div>
+      <div class="role-item reveal"><h3>Regional Proxy, Black Lunch Table</h3><p>Supports documentation of Black artists, scholars and cultural figures on Wikimedia.</p></div>
+      <div class="role-item reveal"><h3>Grant Manager, Dagbani Wikimedians User Group</h3><p>Manages funds for the group's language digitization programs in Northern Ghana.</p></div>
+      <div class="role-item reveal"><h3>Wikimedian in Residence</h3><p>Wikidata for Education, Ghana pilot. Works with institutions to put curriculum data into Wikidata and train educators as contributors.</p></div>
+      <div class="role-item reveal"><h3>Community co-founder and lead</h3><p>Co-lead of the Gurene Wikimedia Community (2021 onward). Co-founder of the Igala Wikimedia Community in Nigeria.</p></div>
+    </div>
+    <div class="langs reveal">
+      <h3>Languages being incubated on Wikipedia</h3>
+      <p>Dagbani, Gurene (Frafra), Igala, Dagaare, Mampruli, Waale, Safaliba, Tampulma, Vagla, Sisaala and Kamara, along with other Gur/Mabia languages in Burkina Faso and Benin.</p>
+      <p>I also led the Dagbani voice dataset effort on Mozilla Common Voice, which supports speech recognition research for the language.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Skills</p>
+    <h2 class="title">What I work with</h2>
+    <div class="skills">
+      <div class="reveal">
+        <h3>Technical</h3>
+        <ul>
+          <li>Python</li>
+          <li>JavaScript, HTML and CSS</li>
+          <li>Go</li>
+          <li>REST API design</li>
+          <li>Deep learning and computer vision</li>
+          <li>Natural language processing</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>Research</h3>
+        <ul>
+          <li>PRISMA systematic reviews</li>
+          <li>Academic writing and publication</li>
+          <li>Digital forensics investigation</li>
+          <li>Data analysis and visualization</li>
+          <li>Cybersecurity principles</li>
+          <li>Multimedia deepfake analysis</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>Language and community</h3>
+        <ul>
+          <li>Wikipedia and Wikidata editing</li>
+          <li>Dagbani language and linguistics</li>
+          <li>Grant writing and management</li>
+          <li>Community outreach and partnerships</li>
+          <li>Mozilla Common Voice and speech data</li>
+          <li>Training and capacity building</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 class="reveal">Open to collaboration</h2>
+    <p class="lead reveal">I'm interested in research partnerships, speaking invitations, fellowships and Wikimedia projects. The quickest way to reach me is email.</p>
+    <div class="links reveal">
+      <a href="mailto:fuseinikamaldeen@gmail.com"><svg class="icon"><use href="#i-mail"/></svg> fuseinikamaldeen@gmail.com</a>
+      <a href="https://www.linkedin.com/in/mohammed-kamal-deen-fuseini-946242122/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a>
+      <a href="https://github.com/DNShitobu" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
+      <a href="https://meta.wikimedia.org/wiki/User:Dnshitobu" target="_blank" rel="noopener"><svg class="icon"><use href="#i-globe"/></svg> Wikimedia</a>
+      <a href="https://orcid.org/0000-0003-0140-4878" target="_blank" rel="noopener"><svg class="icon"><use href="#i-orcid"/></svg> ORCID</a>
+      <a href="https://x.com/dnshitobu" target="_blank" rel="noopener"><svg class="icon fill"><use href="#i-x"/></svg> X</a>
+      <a href="https://web.facebook.com/proff.optimistic" target="_blank" rel="noopener"><svg class="icon"><use href="#i-facebook"/></svg> Facebook</a>
+      <a href="https://www.instagram.com/dnshitobu/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-instagram"/></svg> Instagram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mohammed Kamal-Deen Fuseini</span>
+    <span>Tamale, Ghana · <a href="https://meta.wikimedia.org/wiki/User:Dnshitobu" target="_blank" rel="noopener">Dnshitobu on Wikimedia</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var header=document.querySelector('header.site');
+
+  /* theme */
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',t);
+    try{localStorage.setItem('theme',t);}catch(e){}
+  });
+
+  /* mobile menu */
+  var menuBtn=document.getElementById('menuBtn'),mobile=document.getElementById('mobileNav');
+  function setMenu(open){
+    mobile.classList.toggle('open',open);
+    menuBtn.setAttribute('aria-expanded',open);
+    menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  menuBtn.addEventListener('click',function(){setMenu(!mobile.classList.contains('open'));});
+  mobile.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+  /* header border + current section */
+  var links=document.querySelectorAll('nav.primary a');
+  var secs=[].slice.call(document.querySelectorAll('main section[id]'));
+  function onScroll(){
+    header.classList.toggle('scrolled',window.scrollY>10);
+    var cur='';
+    secs.forEach(function(s){if(window.scrollY>=s.offsetTop-120)cur=s.id;});
+    links.forEach(function(a){
+      if(a.getAttribute('href')==='#'+cur)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* reveal on scroll */
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{threshold:.08});
+    items.forEach(function(el){io.observe(el);});
+  }else{
+    items.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
